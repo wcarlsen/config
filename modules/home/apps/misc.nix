@@ -5,5 +5,6 @@
     mpv
     slack
     spotify
+    handy
   ];
 }

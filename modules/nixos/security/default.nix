@@ -1,6 +1,6 @@
 {pkgs, ...}: {
   # Smartcard reader
-  services.pcscd.enable = true;
+  # services.pcscd.enable = true;
 
   services.udev.packages = [pkgs.yubikey-personalization];
 
@@ -19,5 +19,5 @@
     login.u2fAuth = true;
     sudo.u2fAuth = true;
     kde.u2fAuth = true;
-  };
+  }; # pamu2fcfg > ~/.config/Yubico/u2f_keys
 }
