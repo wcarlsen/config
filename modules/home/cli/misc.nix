@@ -27,5 +27,6 @@
     xsel
     yubikey-manager
     yubikey-personalization
+    openssl
   ];
 }
