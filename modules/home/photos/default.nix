@@ -1,5 +1,5 @@
 {pkgs, ...}: {
   home.packages = with pkgs; [
-    darktable
+    (darktable.override {withAi = true;})
   ];
 }
