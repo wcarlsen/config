@@ -17,7 +17,7 @@
       # asdine.cue
       timonwong.shellcheck
       mkhl.direnv
-      github.copilot-chat
+      # github.copilot-chat
     ];
     profiles.default.userSettings = {
       security.workspace.trust.enabled = false;

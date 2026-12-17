@@ -1,5 +1,5 @@
-{
-  programs.pi-coding-agent = {
-    enable = true;
-  };
+{pkgs, ...}: {
+  home.packages = with pkgs; [
+    omp
+  ];
 }

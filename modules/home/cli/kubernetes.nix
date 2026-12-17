@@ -31,7 +31,6 @@ in {
     kor
     kyverno
     clusterctl
-    # sofka
   ];
 
   # Zsh plugin
@@ -42,8 +41,8 @@ in {
     k = "kubectl";
     kx = "kubie ctx";
     kb = "kubie ns";
-    sofkapriv = "sofka --write";
-    k9s = "sofka";
+    sofkapriv = "sofka --write --allow-v1-client-cert";
+    k9s = "sofka --allow-v1-client-cert";
     k9spriv = "sofkapriv";
   };
 
